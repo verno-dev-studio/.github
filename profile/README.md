@@ -28,7 +28,7 @@ We build production websites on the platform that actually fits the job — hand
 ### 🛠 Stack
 
 `React` · `JavaScript` · `HTML` · `CSS / Sass` · `PHP`
-`WordPress` · `Shopify` · `Webflow` · `WooCommerce` · `Tilda` · `GetCourse` · `OpenCart` · `Figma`
+`WordPress` · `Shopify` · `Webflow` · `WooCommerce` · `Tilda` · `GetCourse` · `OpenCart` · `1С` · `Figma`
 
 ### 📫 Work with us
 
