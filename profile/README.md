@@ -16,10 +16,11 @@ We build production websites on the platform that actually fits the job — hand
 |---|---|---|
 | **Japan's Goods** — e-commerce storefront | React · Vite | [live](https://verno-dev-studio.github.io/japans-goods-e-store/) · [code](https://github.com/verno-dev-studio/japans-goods-e-store) |
 | **Game Store** — product landing | React · Vite | [live](https://verno-dev-studio.github.io/games-e-store/) · [code](https://github.com/verno-dev-studio/games-e-store) |
-| **Workout Diary** — map-based tracker | JavaScript · Leaflet | [live](https://verno-dev-studio.github.io/workout-diary/) · [code](https://github.com/verno-dev-studio/workout-diary) |
+| **ATLAS** — premium map-based workout diary | JavaScript · Leaflet | [live](https://verno-dev-studio.github.io/workout-diary/) · [code](https://github.com/verno-dev-studio/workout-diary) |
 | **Guitar Lessons** — responsive landing | HTML · CSS · JS | [live](https://verno-dev-studio.github.io/guitar-lessons-landing-page/) · [code](https://github.com/verno-dev-studio/guitar-lessons-landing-page) |
 | **Hot Air Balloon Tours** — landing | HTML · CSS · JS | [live](https://verno-dev-studio.github.io/Hot-air-ballon-landing/) · [code](https://github.com/verno-dev-studio/Hot-air-ballon-landing) |
 | **Tourism Company** — landing | HTML · CSS · JS | [live](https://verno-dev-studio.github.io/company-demo-landing/) · [code](https://github.com/verno-dev-studio/company-demo-landing) |
+| **МУКА́** — premium bakery landing | HTML · CSS | [live](https://verno-dev-studio.github.io/muka-bakery/) · [code](https://github.com/verno-dev-studio/muka-bakery) |
 | **SEVERPRINT** — 3D-printing service | Tilda | [live](https://verno-dev-studio.github.io/tilda-severprint/) · [code](https://github.com/verno-dev-studio/tilda-severprint) |
 | **MoneyPort** — cross-border payments | Tilda | [live](https://verno-dev-studio.github.io/tilda-moneyport/) · [code](https://github.com/verno-dev-studio/tilda-moneyport) |
 
